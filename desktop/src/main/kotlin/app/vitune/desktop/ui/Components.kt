@@ -170,7 +170,11 @@ fun LikedArtwork(size: Dp, modifier: Modifier = Modifier, corner: Dp = 8.dp) {
         modifier = modifier
             .size(size)
             .clip(RoundedCornerShape(corner))
+<<<<<<< HEAD
             .background(Brush.linearGradient(listOf(Color(0xFFFA2D48), Color(0xFFFF375F), Color(0xFFFF6482)))),
+=======
+            .background(Brush.linearGradient(listOf(Color(0xFF4F2BD9), Palette.Violet, Color(0xFFB79CFF)))),
+>>>>>>> origin/feature/ViTune-Desktop
         contentAlignment = Alignment.Center
     ) {
         Icon(AppIcons.Favorite, null, tint = Color.White, modifier = Modifier.size(size * 0.42f))

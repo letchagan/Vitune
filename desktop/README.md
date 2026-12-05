@@ -1,7 +1,15 @@
+<<<<<<< HEAD
 # Ondo Desktop (Windows & Linux)
 
 A desktop music player for **Windows** and **Linux** (iOS will be built later). It uses YouTube Music
 for search and "radio" queues, yt-dlp for audio stream URLs, and VLC for playback.
+=======
+﻿# ViTune Desktop (Windows)
+
+A desktop music player built on ViTune's code. It reuses ViTune's YouTube Music
+provider for search and "radio" queues, yt-dlp for audio stream URLs (the same tool
+the Android app uses internally), and VLC for playback.
+>>>>>>> origin/feature/ViTune-Desktop
 
 ## Features in this first version
 
@@ -61,8 +69,11 @@ The first build downloads Gradle and all libraries, so it takes several minutes.
 
 ## Make an installer
 
+<<<<<<< HEAD
 ### Windows
 
+=======
+>>>>>>> origin/feature/ViTune-Desktop
 ```powershell
 .\gradlew.bat packageMsi     # or packageExe
 ```
@@ -70,6 +81,7 @@ The first build downloads Gradle and all libraries, so it takes several minutes.
 The installer appears in `build\compose\binaries\main\msi\` (or `exe\`). It includes VLC
 (see above), and yt-dlp is fetched by the app itself. Users only need Deno or Node.js.
 
+<<<<<<< HEAD
 ### Linux
 
 Install VLC and Java 21+ (e.g. `sudo apt install vlc openjdk-21-jdk`), then:
@@ -80,6 +92,8 @@ Install VLC and Java 21+ (e.g. `sudo apt install vlc openjdk-21-jdk`), then:
 ./gradlew packageAppImage    # build AppImage
 ```
 
+=======
+>>>>>>> origin/feature/ViTune-Desktop
 VLC is licensed under the LGPL/GPL; its `COPYING.txt` is installed alongside it in
 `app\resources\vlc\`.
 
@@ -93,7 +107,11 @@ VLC is licensed under the LGPL/GPL; its `COPYING.txt` is installed alongside it 
 | `player/PlayerController.kt` | Queue and playback state |
 | `ui/` | The Compose Desktop interface |
 
+<<<<<<< HEAD
 App data (yt-dlp, playlists, settings) is stored in `%LOCALAPPDATA%\Ondo` on Windows and `~/.ondo` on Linux.
+=======
+App data (yt-dlp.exe) is stored in `%LOCALAPPDATA%\ViTuneDesktop`.
+>>>>>>> origin/feature/ViTune-Desktop
 
 ## Troubleshooting
 

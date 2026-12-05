@@ -89,7 +89,11 @@ fun ImportPlaylistDialog() {
                     Column(Modifier.weight(1f)) {
                         Text("Import a playlist", style = MaterialTheme.typography.titleLarge, color = Palette.TextPrimary)
                         Text(
+<<<<<<< HEAD
                             "Bring your Spotify playlists and albums to Ondo",
+=======
+                            "Bring your Spotify playlists and albums to ViTune",
+>>>>>>> origin/feature/ViTune-Desktop
                             style = MaterialTheme.typography.bodySmall,
                             color = Palette.TextSecondary
                         )

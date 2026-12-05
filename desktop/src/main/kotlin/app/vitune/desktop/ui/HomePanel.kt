@@ -158,11 +158,19 @@ private fun WelcomeHero(modifier: Modifier = Modifier) {
         modifier = modifier
             .fillMaxWidth()
             .clip(RoundedCornerShape(16.dp))
+<<<<<<< HEAD
             .background(Brush.linearGradient(listOf(Color(0xFF9E1128), Palette.Accent, Color(0xFFFF4F6D))))
             .padding(32.dp)
     ) {
         Column {
             Text("WELCOME TO ONDO", style = SectionLabelStyle, color = Color.White.copy(alpha = 0.8f))
+=======
+            .background(Brush.linearGradient(listOf(Color(0xFF3B1E8C), Palette.Violet, Palette.Pink)))
+            .padding(32.dp)
+    ) {
+        Column {
+            Text("WELCOME TO VITUNE", style = SectionLabelStyle, color = Color.White.copy(alpha = 0.8f))
+>>>>>>> origin/feature/ViTune-Desktop
             Spacer(Modifier.height(8.dp))
             Text(
                 "Millions of songs.\nPlay anything, instantly.",

@@ -156,6 +156,7 @@ compose.desktop {
         nativeDistributions {
             appResourcesRootDir.set(bundledResourcesDir)
 
+<<<<<<< HEAD
             targetFormats(TargetFormat.Msi, TargetFormat.Exe, TargetFormat.Deb, TargetFormat.AppImage)
             packageName = "Ondo"
             packageVersion = "1.0.0"
@@ -165,11 +166,22 @@ compose.desktop {
             windows {
                 menuGroup = "Ondo"
                 iconFile.set(project.file("src/main/resources/ondo_icon.ico"))
+=======
+            targetFormats(TargetFormat.Msi, TargetFormat.Exe)
+            packageName = "ViTune"
+            packageVersion = "1.0.0"
+            description = "Modern music player for streaming and local files"
+            modules("java.net.http", "java.naming", "jdk.unsupported")
+
+            windows {
+                menuGroup = "ViTune"
+>>>>>>> origin/feature/ViTune-Desktop
                 shortcut = true
                 dirChooser = true
                 perUserInstall = true
                 upgradeUuid = "6f1d2c3e-8b7a-4e3f-9a51-2c0d7e9b4a18"
             }
+<<<<<<< HEAD
 
             linux {
                 packageName = "ondo"
@@ -177,6 +189,8 @@ compose.desktop {
                 menuGroup = "AudioVideo;Audio;Player;"
                 shortcut = true
             }
+=======
+>>>>>>> origin/feature/ViTune-Desktop
         }
     }
 }

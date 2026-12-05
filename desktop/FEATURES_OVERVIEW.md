@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # ✨ Ondo Desktop - Features Overview (Windows & Linux)
+=======
+# ✨ ViTune Desktop - Spotify-Like Features (Phase 1)
+>>>>>>> origin/feature/ViTune-Desktop
 
 ## New UI Layout
 
@@ -209,8 +213,13 @@ Future Shortcuts (Phase 2):
 - ✅ User preferences (theme, etc.)
 
 ### Storage Location
+<<<<<<< HEAD
 - **Windows**: `%LOCALAPPDATA%\Ondo\`
 - **Linux**: `~/.ondo/`
+=======
+- **Windows**: `%LOCALAPPDATA%\ViTuneDesktop\`
+- **Linux/Mac**: `~/.vitune-desktop/`
+>>>>>>> origin/feature/ViTune-Desktop
 
 ---
 

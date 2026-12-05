@@ -9,7 +9,10 @@ import androidx.compose.animation.slideInVertically
 import androidx.compose.animation.slideOutVertically
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
+<<<<<<< HEAD
 import androidx.compose.foundation.border
+=======
+>>>>>>> origin/feature/ViTune-Desktop
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -26,7 +29,10 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
+<<<<<<< HEAD
 import androidx.compose.material3.HorizontalDivider
+=======
+>>>>>>> origin/feature/ViTune-Desktop
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -73,9 +79,14 @@ fun App(ui: UiActions, setupStatus: String?, setupFailed: Boolean) {
                         Modifier
                             .weight(1f)
                             .fillMaxHeight()
+<<<<<<< HEAD
                             .clip(RoundedCornerShape(14.dp))
                             .background(Palette.Panel)
                             .border(0.5.dp, Palette.Outline.copy(alpha = 0.7f), RoundedCornerShape(14.dp))
+=======
+                            .clip(RoundedCornerShape(12.dp))
+                            .background(Palette.Panel)
+>>>>>>> origin/feature/ViTune-Desktop
                     ) {
                         TopBar()
                         AnimatedContent(
@@ -103,9 +114,13 @@ fun App(ui: UiActions, setupStatus: String?, setupFailed: Boolean) {
                     Banner(text = message, isError = true, onDismiss = { controller.error = null })
                 }
 
+<<<<<<< HEAD
                 Spacer(Modifier.height(8.dp))
                 HorizontalDivider(thickness = 0.5.dp, color = Palette.Outline.copy(alpha = 0.65f))
                 PlayerBar(Modifier.background(Palette.Panel.copy(alpha = 0.94f)))
+=======
+                PlayerBar()
+>>>>>>> origin/feature/ViTune-Desktop
             }
 
             // Full-window Now Playing view
@@ -240,9 +255,14 @@ fun MissingVlcScreen() {
                     fontWeight = FontWeight.SemiBold
                 )
                 Spacer(Modifier.height(12.dp))
+<<<<<<< HEAD
                 val isWindows = remember { System.getProperty("os.name").orEmpty().lowercase().contains("win") }
                 Text(
                     text = "Ondo plays audio through VLC. Install the 64-bit version of VLC, " +
+=======
+                Text(
+                    text = "ViTune plays audio through VLC. Install the 64-bit version of VLC, " +
+>>>>>>> origin/feature/ViTune-Desktop
                         "then restart this app.",
                     style = MaterialTheme.typography.bodyLarge,
                     color = Palette.TextSecondary
@@ -255,8 +275,12 @@ fun MissingVlcScreen() {
                 }
                 Spacer(Modifier.height(12.dp))
                 Text(
+<<<<<<< HEAD
                     text = if (isWindows) "Or run:  winget install VideoLAN.VLC"
                     else "Or install via your package manager:  sudo apt install vlc  /  sudo dnf install vlc",
+=======
+                    text = "Or run:  winget install VideoLAN.VLC",
+>>>>>>> origin/feature/ViTune-Desktop
                     style = MaterialTheme.typography.bodyMedium,
                     color = Palette.TextMuted
                 )

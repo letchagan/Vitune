@@ -22,12 +22,21 @@ import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.TimeUnit
 
 /**
+<<<<<<< HEAD
  * Resolves playable audio stream URLs with yt-dlp, the same tool the mobile app
  * runs internally. The platform build of yt-dlp (Windows/Linux) is downloaded on
  * first launch and kept up to date, because YouTube changes often and old versions stop working.
  */
 class YtDlp(private val dataDir: Path) {
     private val exe: Path = dataDir.resolve(if (isWindows) "yt-dlp.exe" else "yt-dlp")
+=======
+ * Resolves playable audio stream URLs with yt-dlp, the same tool the Android app
+ * runs internally. The Windows build of yt-dlp is downloaded on first launch and
+ * kept up to date, because YouTube changes often and old versions stop working.
+ */
+class YtDlp(private val dataDir: Path) {
+    private val exe: Path = dataDir.resolve("yt-dlp.exe")
+>>>>>>> origin/feature/ViTune-Desktop
     private val urlCache = ConcurrentHashMap<String, CachedUrl>()
     private val ready = CompletableDeferred<Unit>()
 
@@ -127,20 +136,31 @@ class YtDlp(private val dataDir: Path) {
 
     private fun download() {
         Files.createDirectories(dataDir)
+<<<<<<< HEAD
         val partial = dataDir.resolve(if (isWindows) "yt-dlp.exe.part" else "yt-dlp.part")
         val client = HttpClient.newBuilder()
             .followRedirects(HttpClient.Redirect.ALWAYS)
             .build()
         val request = HttpRequest.newBuilder(URI.create(downloadUrl)).GET().build()
+=======
+        val partial = dataDir.resolve("yt-dlp.exe.part")
+        val client = HttpClient.newBuilder()
+            .followRedirects(HttpClient.Redirect.ALWAYS)
+            .build()
+        val request = HttpRequest.newBuilder(URI.create(DOWNLOAD_URL)).GET().build()
+>>>>>>> origin/feature/ViTune-Desktop
         val response = client.send(request, HttpResponse.BodyHandlers.ofFile(partial))
         if (response.statusCode() != 200) {
             Files.deleteIfExists(partial)
             error("Couldn't download yt-dlp (HTTP ${response.statusCode()})")
         }
         Files.move(partial, exe, StandardCopyOption.REPLACE_EXISTING)
+<<<<<<< HEAD
         if (!isWindows) {
             exe.toFile().setExecutable(true)
         }
+=======
+>>>>>>> origin/feature/ViTune-Desktop
     }
 
     private fun exec(args: List<String>, timeoutSeconds: Long): String {
@@ -176,16 +196,24 @@ class YtDlp(private val dataDir: Path) {
             .split(File.pathSeparator)
             .any { dir -> dir.isNotBlank() && File(dir, name).isFile }
 
+<<<<<<< HEAD
         val candidates = if (isWindows) listOf("deno.exe", "node.exe", "bun.exe") else listOf("deno", "node", "bun")
         when {
             onPath(candidates[0]) -> emptyList()
             onPath(candidates[1]) -> listOf("--js-runtimes", "node")
             onPath(candidates[2]) -> listOf("--js-runtimes", "bun")
+=======
+        when {
+            onPath("deno.exe") -> emptyList()
+            onPath("node.exe") -> listOf("--js-runtimes", "node")
+            onPath("bun.exe") -> listOf("--js-runtimes", "bun")
+>>>>>>> origin/feature/ViTune-Desktop
             else -> emptyList()
         }
     }
 
     private companion object {
+<<<<<<< HEAD
         val isWindows: Boolean =
             System.getProperty("os.name").orEmpty().lowercase().contains("win")
 
@@ -197,6 +225,9 @@ class YtDlp(private val dataDir: Path) {
             isArm64 -> "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux_aarch64"
             else -> "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux"
         }
+=======
+        const val DOWNLOAD_URL = "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe"
+>>>>>>> origin/feature/ViTune-Desktop
 
         // YouTube stream URLs expire after roughly six hours
         const val URL_CACHE_MS = 4 * 60 * 60 * 1000L

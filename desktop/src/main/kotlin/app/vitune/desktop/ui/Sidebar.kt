@@ -1,8 +1,12 @@
 package app.vitune.desktop.ui
 
+<<<<<<< HEAD
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
+=======
+import androidx.compose.foundation.background
+>>>>>>> origin/feature/ViTune-Desktop
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.hoverable
 import androidx.compose.foundation.interaction.MutableInteractionSource
@@ -30,12 +34,16 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+<<<<<<< HEAD
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
+=======
+import androidx.compose.ui.graphics.Color
+>>>>>>> origin/feature/ViTune-Desktop
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.input.pointer.PointerIcon
 import androidx.compose.ui.input.pointer.pointerHoverIcon
@@ -55,18 +63,37 @@ fun Sidebar(modifier: Modifier = Modifier) {
         Column(
             Modifier
                 .fillMaxWidth()
+<<<<<<< HEAD
                 .clip(RoundedCornerShape(14.dp))
                 .background(Palette.Panel)
                 .border(0.5.dp, Palette.Outline.copy(alpha = 0.7f), RoundedCornerShape(14.dp))
+=======
+                .clip(RoundedCornerShape(12.dp))
+                .background(Palette.Panel)
+>>>>>>> origin/feature/ViTune-Desktop
                 .padding(vertical = 12.dp, horizontal = 8.dp)
         ) {
             Row(
                 verticalAlignment = Alignment.CenterVertically,
                 modifier = Modifier.padding(start = 12.dp, top = 4.dp, bottom = 14.dp)
             ) {
+<<<<<<< HEAD
                 OndoLogo(modifier = Modifier.size(34.dp))
                 Spacer(Modifier.width(10.dp))
                 Text("Ondo", style = MaterialTheme.typography.titleLarge, color = Palette.TextPrimary)
+=======
+                Box(
+                    contentAlignment = Alignment.Center,
+                    modifier = Modifier
+                        .size(32.dp)
+                        .clip(RoundedCornerShape(9.dp))
+                        .background(Palette.AccentGradient)
+                ) {
+                    Icon(AppIcons.MusicNote, null, tint = Color.White, modifier = Modifier.size(20.dp))
+                }
+                Spacer(Modifier.width(10.dp))
+                Text("ViTune", style = MaterialTheme.typography.titleLarge, color = Palette.TextPrimary)
+>>>>>>> origin/feature/ViTune-Desktop
             }
             NavRow("Home", AppIcons.Home, screen is Screen.Home) { ui.navigate(Screen.Home) }
             NavRow("Search", AppIcons.Search, screen is Screen.Search) { ui.focusSearch() }
@@ -80,9 +107,14 @@ fun Sidebar(modifier: Modifier = Modifier) {
             Modifier
                 .weight(1f)
                 .fillMaxWidth()
+<<<<<<< HEAD
                 .clip(RoundedCornerShape(14.dp))
                 .background(Palette.Panel)
                 .border(0.5.dp, Palette.Outline.copy(alpha = 0.7f), RoundedCornerShape(14.dp))
+=======
+                .clip(RoundedCornerShape(12.dp))
+                .background(Palette.Panel)
+>>>>>>> origin/feature/ViTune-Desktop
                 .padding(8.dp)
         ) {
             Row(
@@ -213,15 +245,20 @@ fun Sidebar(modifier: Modifier = Modifier) {
 private fun NavRow(label: String, icon: ImageVector, selected: Boolean, onClick: () -> Unit) {
     val interaction = remember { MutableInteractionSource() }
     val hovered by interaction.collectIsHoveredAsState()
+<<<<<<< HEAD
     val color = when {
         selected -> Palette.Accent
         hovered -> Palette.TextPrimary
         else -> Palette.TextSecondary
     }
+=======
+    val color = if (selected || hovered) Palette.TextPrimary else Palette.TextSecondary
+>>>>>>> origin/feature/ViTune-Desktop
     Row(
         verticalAlignment = Alignment.CenterVertically,
         modifier = Modifier
             .fillMaxWidth()
+<<<<<<< HEAD
             .clip(RoundedCornerShape(10.dp))
             .background(
                 when {
@@ -230,18 +267,31 @@ private fun NavRow(label: String, icon: ImageVector, selected: Boolean, onClick:
                     else -> Color.Transparent
                 }
             )
+=======
+            .clip(RoundedCornerShape(8.dp))
+            .background(if (selected) Color.White.copy(alpha = 0.07f) else Color.Transparent)
+>>>>>>> origin/feature/ViTune-Desktop
             .hoverable(interaction)
             .pointerHoverIcon(PointerIcon.Hand)
             .clickable(onClick = onClick)
             .padding(horizontal = 12.dp, vertical = 10.dp)
     ) {
+<<<<<<< HEAD
         Icon(icon, null, tint = color, modifier = Modifier.size(22.dp))
+=======
+        Icon(icon, null, tint = if (selected) Palette.Violet else color, modifier = Modifier.size(22.dp))
+>>>>>>> origin/feature/ViTune-Desktop
         Spacer(Modifier.width(14.dp))
         Text(
             label,
             style = MaterialTheme.typography.bodyLarge,
+<<<<<<< HEAD
             color = if (selected) Palette.TextPrimary else color,
             fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Medium
+=======
+            color = color,
+            fontWeight = if (selected) FontWeight.Bold else FontWeight.SemiBold
+>>>>>>> origin/feature/ViTune-Desktop
         )
     }
 }
@@ -296,6 +346,7 @@ private fun LibraryRow(
         if (playing) EqualizerBars(LocalUi.current.controller.isPlaying)
     }
 }
+<<<<<<< HEAD
 
 /** Vector Ondo wave logo matching ondo-logo.html. */
 @Composable
@@ -352,3 +403,5 @@ fun OndoLogo(modifier: Modifier = Modifier) {
         drawCircle(brush = gradient, radius = 11f * scale, alpha = 1f)
     }
 }
+=======
+>>>>>>> origin/feature/ViTune-Desktop

@@ -145,7 +145,11 @@ class PlayerController(
 
     // Starting playback
 
+<<<<<<< HEAD
     /** Plays [song] and fills the queue with YouTube Music's radio for it, like tapping a song in Ondo. */
+=======
+    /** Plays [song] and fills the queue with YouTube Music's radio for it, like tapping a song in ViTune. */
+>>>>>>> origin/feature/ViTune-Desktop
     fun playRadio(song: Song) {
         unshuffledQueue = null
         isShuffled = false

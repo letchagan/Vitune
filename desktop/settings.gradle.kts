@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 rootProject.name = "ondo-desktop"
+=======
+rootProject.name = "vitune-desktop"
+>>>>>>> origin/feature/ViTune-Desktop
 
 pluginManagement {
     repositories {

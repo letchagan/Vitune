@@ -7,9 +7,12 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+<<<<<<< HEAD
 import androidx.compose.ui.graphics.painter.BitmapPainter
 import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.graphics.toComposeImageBitmap
+=======
+>>>>>>> origin/feature/ViTune-Desktop
 import androidx.compose.ui.input.key.Key
 import androidx.compose.ui.input.key.KeyEvent
 import androidx.compose.ui.input.key.KeyEventType
@@ -33,6 +36,7 @@ import app.vitune.desktop.ui.UiActions
 import kotlinx.coroutines.CancellationException
 import java.awt.Dimension
 import java.nio.file.Path
+<<<<<<< HEAD
 import javax.imageio.ImageIO
 import kotlin.io.path.Path
 
@@ -50,12 +54,27 @@ private fun loadAppIcon(): Painter? = runCatching {
 fun main() {
     val vlcAvailable = AudioEngine.isVlcAvailable()
     val appIcon = loadAppIcon()
+=======
+import kotlin.io.path.Path
+
+/** %LOCALAPPDATA%\ViTuneDesktop on Windows, ~/.vitune-desktop elsewhere. */
+private val dataDir: Path =
+    System.getenv("LOCALAPPDATA")?.let { Path(it, "ViTuneDesktop") }
+        ?: Path(System.getProperty("user.home"), ".vitune-desktop")
+
+fun main() {
+    val vlcAvailable = AudioEngine.isVlcAvailable()
+>>>>>>> origin/feature/ViTune-Desktop
 
     application {
         val windowState = rememberWindowState(width = 1320.dp, height = 840.dp)
 
         if (!vlcAvailable) {
+<<<<<<< HEAD
             Window(onCloseRequest = ::exitApplication, title = "Ondo", icon = appIcon, state = windowState) {
+=======
+            Window(onCloseRequest = ::exitApplication, title = "ViTune", state = windowState) {
+>>>>>>> origin/feature/ViTune-Desktop
                 AppTheme { MissingVlcScreen() }
             }
             return@application
@@ -105,8 +124,12 @@ fun main() {
                 appState.flush()
                 exitApplication()
             },
+<<<<<<< HEAD
             title = controller.current?.let { "${it.title} • ${it.artists} – Ondo" } ?: "Ondo",
             icon = appIcon,
+=======
+            title = controller.current?.let { "${it.title} • ${it.artists} – ViTune" } ?: "ViTune",
+>>>>>>> origin/feature/ViTune-Desktop
             state = windowState,
             onKeyEvent = { event -> handleShortcut(event, ui) }
         ) {
