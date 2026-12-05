@@ -1,0 +1,29 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#0066FF;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#4D9FFF;stop-opacity:1" />
+        </linearGradient>
+        <radialGradient id="gradientRadial">
+            <stop offset="0%" style="stop-color:#4D9FFF;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#0066FF;stop-opacity:1" />
+        </radialGradient>
+    </defs>
+
+    <!-- Background circle -->
+    <circle cx="150" cy="150" r="140" fill="none" stroke="url(#gradient1)" stroke-width="2" opacity="0.3"/>
+
+    <!-- Sound waves - stylized O -->
+    <path d="M 150 80 Q 190 80 190 150 Q 190 220 150 220 Q 110 220 110 150 Q 110 80 150 80"
+          fill="none" stroke="url(#gradient1)" stroke-width="8" stroke-linecap="round"/>
+
+    <path d="M 150 60 Q 210 60 210 150 Q 210 240 150 240 Q 90 240 90 150 Q 90 60 150 60"
+          fill="none" stroke="url(#gradient1)" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+
+    <path d="M 150 40 Q 230 40 230 150 Q 230 260 150 260 Q 70 260 70 150 Q 70 40 150 40"
+          fill="none" stroke="url(#gradient1)" stroke-width="4" stroke-linecap="round" opacity="0.3"/>
+
+    <!-- Center accent + dot -->
+    <circle cx="150" cy="150" r="25" fill="url(#gradientRadial)" opacity="0.1"/>
+    <circle cx="150" cy="150" r="8" fill="url(#gradient1)"/>
+</svg>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ondo Logo Design</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            color: #fff;
+            padding: 20px;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .logo-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo-display {
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid rgba(0, 102, 255, 0.2);
+            border-radius: 20px;
+            padding: 40px;
+            backdrop-filter: blur(10px);
+        }
+
+        svg {
+            filter: drop-shadow(0 10px 30px rgba(0, 102, 255, 0.3));
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            color: #b0b8d4;
+            font-size: 14px;
+            text-align: center;
+            max-width: 400px;
+        }
+
+        .variations {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+            width: 100%;
+            max-width: 600px;
+        }
+
+        .variation-item {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(0, 102, 255, 0.1);
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            text-align: center;
+        }
+
+        .variation-item svg {
+            filter: drop-shadow(0 5px 15px rgba(0, 102, 255, 0.2));
+        }
+
+        .size-label {
+            font-size: 12px;
+            color: #4d9fff;
+            font-weight: 600;
+        }
+
+        .instructions {
+            background: rgba(0, 102, 255, 0.05);
+            border-left: 4px solid #0066FF;
+            padding: 20px;
+            border-radius: 8px;
+            max-width: 600px;
+            font-size: 14px;
+            line-height: 1.6;
+            color: #b0b8d4;
+        }
+
+        .instructions h3 {
+            color: #4d9fff;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .instructions ol {
+            margin-left: 20px;
+        }
+
+        .instructions li {
+            margin-bottom: 8px;
+        }
+
+        .code {
+            background: #0a0e27;
+            border: 1px solid #1a1f3a;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            color: #4d9fff;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo-section">
+            <h1>Ondo Logo</h1>
+            <div class="logo-display">
+                <svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Background circle -->
+                    <circle cx="150" cy="150" r="140" fill="none" stroke="url(#gradient1)" stroke-width="2" opacity="0.3"/>
+
+                    <!-- Gradient definition -->
+                    <defs>
+                        <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#0066FF;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#4D9FFF;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="gradient2" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#0066FF;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#4D9FFF;stop-opacity:1" />
+                        </linearGradient>
+                        <radialGradient id="gradientRadial">
+                            <stop offset="0%" style="stop-color:#4D9FFF;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#0066FF;stop-opacity:1" />
+                        </radialGradient>
+                    </defs>
+
+                    <!-- Sound waves - stylized O -->
+                    <!-- Wave 1 (innermost) -->
+                    <path d="M 150 80 Q 190 80 190 150 Q 190 220 150 220 Q 110 220 110 150 Q 110 80 150 80"
+                          fill="none" stroke="url(#gradient1)" stroke-width="8" stroke-linecap="round"/>
+
+                    <!-- Wave 2 -->
+                    <path d="M 150 60 Q 210 60 210 150 Q 210 240 150 240 Q 90 240 90 150 Q 90 60 150 60"
+                          fill="none" stroke="url(#gradient1)" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+
+                    <!-- Wave 3 (outermost) -->
+                    <path d="M 150 40 Q 230 40 230 150 Q 230 260 150 260 Q 70 260 70 150 Q 70 40 150 40"
+                          fill="none" stroke="url(#gradient1)" stroke-width="4" stroke-linecap="round" opacity="0.3"/>
+
+                    <!-- Music note accent in center -->
+                    <circle cx="150" cy="150" r="25" fill="url(#gradientRadial)" opacity="0.1"/>
+
+                    <!-- Central dot -->
+                    <circle cx="150" cy="150" r="8" fill="url(#gradient1)"/>
+                </svg>
+            </div>
+            <p class="subtitle">Modern music player with flowing wave design representing sound and continuous flow</p>
+        </div>
+
+        <div class="variations">
+            <div class="variation-item">
+                <svg width="120" height="120" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="grad-v1" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#0066FF;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#4D9FFF;stop-opacity:1" />
+                        </linearGradient>
+                        <radialGradient id="gradRad-v1">
+                            <stop offset="0%" style="stop-color:#4D9FFF;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#0066FF;stop-opacity:1" />
+                        </radialGradient>
+                    </defs>
+                    <path d="M 150 80 Q 190 80 190 150 Q 190 220 150 220 Q 110 220 110 150 Q 110 80 150 80" fill="none" stroke="url(#grad-v1)" stroke-width="8" stroke-linecap="round"/>
+                    <path d="M 150 60 Q 210 60 210 150 Q 210 240 150 240 Q 90 240 90 150 Q 90 60 150 60" fill="none" stroke="url(#grad-v1)" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+                    <circle cx="150" cy="150" r="8" fill="url(#grad-v1)"/>
+                </svg>
+                <span class="size-label">512×512</span>
+                <span class="size-label">App Icon</span>
+            </div>
+
+            <div class="variation-item">
+                <svg width="100" height="100" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="grad-v2" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#0066FF;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#4D9FFF;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M 150 80 Q 190 80 190 150 Q 190 220 150 220 Q 110 220 110 150 Q 110 80 150 80" fill="none" stroke="url(#grad-v2)" stroke-width="8" stroke-linecap="round"/>
+                    <circle cx="150" cy="150" r="8" fill="url(#grad-v2)"/>
+                </svg>
+                <span class="size-label">256×256</span>
+                <span class="size-label">Windows Icon</span>
+            </div>
+
+            <div class="variation-item">
+                <svg width="80" height="80" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="grad-v3" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#0066FF;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#4D9FFF;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M 150 80 Q 190 80 190 150 Q 190 220 150 220 Q 110 220 110 150 Q 110 80 150 80" fill="none" stroke="url(#grad-v3)" stroke-width="8" stroke-linecap="round"/>
+                    <circle cx="150" cy="150" r="8" fill="url(#grad-v3)"/>
+                </svg>
+                <span class="size-label">128×128</span>
+                <span class="size-label">Installer Icon</span>
+            </div>
+
+            <div class="variation-item">
+                <svg width="60" height="60" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="grad-v4" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#0066FF;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#4D9FFF;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M 150 100 Q 180 100 180 150 Q 180 200 150 200 Q 120 200 120 150 Q 120 100 150 100" fill="none" stroke="url(#grad-v4)" stroke-width="8" stroke-linecap="round"/>
+                    <circle cx="150" cy="150" r="8" fill="url(#grad-v4)"/>
+                </svg>
+                <span class="size-label">32×32</span>
+                <span class="size-label">Favicon</span>
+            </div>
+        </div>
+
+        <div class="instructions">
+            <h3>📥 How to Use This Logo</h3>
+            <ol>
+                <li><strong>Download as PNG:</strong> Right-click on the main logo → Save as PNG</li>
+                <li><strong>Export at different sizes:</strong> Use an image editor (Photoshop, GIMP, Figma) to export each size</li>
+                <li><strong>Keep transparency:</strong> Save with transparent background (PNG format)</li>
+                <li><strong>Place in folder:</strong> Save to <span class="code">D:\ViTune-1.2.6\desktop\src\main\resources\</span></li>
+                <li><strong>Name files:</strong>
+                    <ul style="margin-left: 20px; margin-top: 10px;">
+                        <li><span class="code">ondo_icon_512.png</span> (512×512)</li>
+                        <li><span class="code">ondo_icon_256.png</span> (256×256)</li>
+                        <li><span class="code">ondo_icon.ico</span> (Windows format)</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+    </div>
+</body>
+</html>
